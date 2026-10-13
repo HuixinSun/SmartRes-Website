@@ -32,3 +32,5 @@
 #results tbody tr:last-child{border-bottom:1.5px solid #111}
 #results .inline-link{color:#111;text-decoration:underline;text-decoration-color:#777;text-underline-offset:3px}
 #results .result-note{color:#333;font-size:14px;line-height:1.6}
+
+.opening-figure figure{width:850px;margin-inline:auto}.opening-figure .figure-button{width:100%;margin-inline:auto}.opening-figure figcaption{line-height:1.5;margin-top:14px}
