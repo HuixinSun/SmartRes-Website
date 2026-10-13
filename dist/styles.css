@@ -14,3 +14,5 @@
 #results tbody tr:last-child{border-bottom:0}
 #results .inline-link{color:#1367a7;text-decoration:underline;text-decoration-color:#b4cfe4;text-underline-offset:3px}
 #results .result-note{line-height:1.6;color:#526173}
+
+.assembly-illustration .figure-button{width:340px}.illustration figcaption{line-height:1.5}.section-lede{line-height:1.5}
