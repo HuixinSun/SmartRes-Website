@@ -20,3 +20,15 @@
 .method-assembly{width:850px;max-width:100%;margin:30px auto 8px;display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:42px;align-items:center}.method-assembly h3{font-size:22px;font-weight:400;margin:0 0 14px}.method-assembly p{font-size:18px;line-height:1.6;margin:0}.method-assembly figure{width:100%;margin:0}.method-assembly .figure-button{width:100%}@media(max-width:600px){.method-assembly{grid-template-columns:1fr;gap:22px}.method-assembly figure{max-width:230px;margin:auto}}
 
 #method>figure{margin-inline:auto}#method>figure>.figure-button{width:850px;margin-inline:auto}#qualitative>figure{width:1050px;max-width:100%;margin-inline:auto}#qualitative .figure-button{width:100%;margin-inline:auto}
+
+/* Plain monochrome results, with booktabs-style rules and readable numerals. */
+#results .table-scroll{border:0;border-radius:0;background:#fff}
+#results table{font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:1.5;color:#111;font-variant-numeric:tabular-nums}
+#results caption{padding:0 0 14px;background:#fff;color:#222;font-size:15px;line-height:1.5}
+#results thead{background:#fff;color:#111;border-top:1.5px solid #111;border-bottom:1px solid #111}
+#results th,#results td{padding:11px 9px;border-bottom:0;font-weight:400}
+#results tbody tr:nth-child(even):not(.ours),#results .ours{background:#fff;color:#111}
+#results tbody tr.ours:has(+tr.ours){border-top:1px solid #111}
+#results tbody tr:last-child{border-bottom:1.5px solid #111}
+#results .inline-link{color:#111;text-decoration:underline;text-decoration-color:#777;text-underline-offset:3px}
+#results .result-note{color:#333;font-size:14px;line-height:1.6}
