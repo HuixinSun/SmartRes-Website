@@ -16,3 +16,5 @@
 #results .result-note{line-height:1.6;color:#526173}
 
 .assembly-illustration .figure-button{width:340px}.illustration figcaption{line-height:1.5}.section-lede{line-height:1.5}
+
+.method-assembly{width:850px;max-width:100%;margin:30px auto 8px;display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:42px;align-items:center}.method-assembly h3{font-size:22px;font-weight:400;margin:0 0 14px}.method-assembly p{font-size:18px;line-height:1.6;margin:0}.method-assembly figure{width:100%;margin:0}.method-assembly .figure-button{width:100%}@media(max-width:600px){.method-assembly{grid-template-columns:1fr;gap:22px}.method-assembly figure{max-width:230px;margin:auto}}
